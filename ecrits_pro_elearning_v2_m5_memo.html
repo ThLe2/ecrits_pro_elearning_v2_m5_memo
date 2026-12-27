@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le mail et le courrier professionnels</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}@media(max-width:640px){td:first-child{white-space:normal}.carte table{display:block;overflow-x:auto;max-width:100%}}@media print{body{font-size:12.5px}table{font-size:12px}th,td{padding:5px 8px}.carte{padding:10px 14px;margin:8px 0}h2{margin-top:16px;break-after:avoid}tr,.enc,li{break-inside:avoid}.wrap{padding-bottom:0}footer{margin-top:14px;padding:10px}}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Écrits professionnels · @learning <span>/</span> Module 5</div><h1>Le mail et le courrier professionnels</h1><p class="sous">Fiche mémo — Objet, structure, ton, choix du support, relecture avant envoi</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="ecrits_pro_elearning_v2_m5_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2><span class="num">1 ·</span>L'objet</h2>
+<div class="carte">
+<p>L'objet est la première chose que lit le destinataire, souvent la seule avant d'ouvrir. Il doit dire de quoi parle le message et permettre de le retrouver.</p>
+<table><thead><tr><th>Défaut</th><th>Pourquoi</th><th>Objet juste</th></tr></thead><tbody><tr><td>Demande · Question · Suite</td><td>Trop vague : impossible de savoir de quoi il s'agit, ni de retrouver le mail.</td><td>Votre devis n° 2215 du 4 avril</td></tr><tr><td>Bonjour, je vous écris au sujet de…</td><td>Une phrase n'est pas un objet ; la formule de politesse va dans le corps du mail.</td><td>Remboursement de la commande n° 6630</td></tr><tr><td>URGENT · IMPORTANT !!!</td><td>Les capitales et la surenchère inquiètent sans informer.</td><td>Pièce à fournir avant le 30 avril — dossier n° 7310</td></tr><tr><td>RE : RE : TR : Question</td><td>L'objet ne correspond plus au contenu après plusieurs échanges : mettez-le à jour quand le sujet change.</td><td>Avoir sur la facture n° 5402</td></tr></tbody></table>
+<div class="enc ci"><span class="t">LA RÈGLE</span>Un objet court, une dizaine de mots au plus : <b>le sujet + un élément qui l'identifie</b> (numéro de dossier, de commande, date).</div>
+</div>
+<h2><span class="num">2 ·</span>La structure du message</h2>
+<div class="carte">
+<p>Un mail professionnel se lit en quelques secondes. Le destinataire doit trouver tout de suite ce qui le concerne, puis ce qu'il doit faire.</p>
+<table><thead><tr><th>Partie</th><th>Son rôle</th><th>Exemple</th></tr></thead><tbody><tr><td><b>La formule d'appel</b></td><td>Elle ouvre le message.</td><td>Madame, · Bonjour Madame Durand,</td></tr><tr><td><b>L'ouverture</b></td><td>Une phrase qui rappelle le contexte : la demande, la date, la référence.</td><td>Vous nous avez signalé le 2 avril que votre commande était incomplète.</td></tr><tr><td><b>Le cœur</b></td><td>L'information principale, dès le début : la réponse, la décision.</td><td>Nous vous remboursons l'article manquant, soit 34,90 €.</td></tr><tr><td><b>La suite à donner</b></td><td>Qui fait quoi, et quand. Une action précise, pas un « tenez-nous au courant ».</td><td>Notre transporteur vous contactera sous 48 heures.</td></tr><tr><td><b>La clôture</b></td><td>Une phrase de conclusion éventuelle, la formule de politesse, puis la signature : prénom, nom, fonction, service, coordonnées.</td><td>Nous restons à votre disposition. · Bien cordialement, · Sophie Lambert — Conseillère clientèle, Service clients</td></tr></tbody></table>
+<div class="enc ci"><span class="t">UN PARAGRAPHE PAR IDÉE</span>Séparez les paragraphes par une ligne blanche. Tout ce qui ne sert pas l'objet du mail (publicité, sujet annexe) en sort.</div>
+</div>
+<h2><span class="num">3 ·</span>Le ton juste</h2>
+<div class="carte">
+<p>Le ton est factuel, courtois et tourné vers la solution. Il ne reproche rien, n'en fait pas trop et ne promet que ce que l'on maîtrise.</p>
+<table><thead><tr><th>À éviter</th><th>Pourquoi</th><th>À écrire</th></tr></thead><tbody><tr><td>Vous avez oublié de joindre votre RIB.</td><td>Le reproche braque le lecteur.</td><td>Pour finaliser votre dossier, merci de nous transmettre votre RIB.</td></tr><tr><td>Comme déjà indiqué à plusieurs reprises…</td><td>Le reproche est implicite, mais il s'entend.</td><td>Comme le précisent nos conditions générales…</td></tr><tr><td>Nous sommes vraiment, vraiment désolés…</td><td>Trop d'excuses affaiblissent le message.</td><td>Nous vous prions de nous excuser pour ce désagrément.</td></tr><tr><td>Votre colis arrivera lundi, c'est garanti.</td><td>Une promesse non maîtrisée devient une nouvelle réclamation.</td><td>Votre colis devrait arriver en début de semaine prochaine.</td></tr><tr><td>Notre procédure interne ne le permet pas.</td><td>Le client ne connaît ni vos procédures ni vos codes internes : parlez de ce qu'il obtient, au « vous ».</td><td>Ce modèle n'est plus disponible ; vous pouvez en revanche choisir un article équivalent.</td></tr></tbody></table>
+<div class="enc al"><span class="t">ANNONCER UNE MAUVAISE NOUVELLE</span>Dans cet ordre : <b>le contexte</b>, <b>la décision</b> dite clairement, accompagnée de <b>sa raison</b> (juste avant ou juste après), puis <b>une solution ou une alternative</b> quand elle existe. On ne cache pas le refus en fin de mail, et on ne le noie pas sous les excuses.</div>
+</div>
+<h2><span class="num">4 ·</span>Mail ou courrier ?</h2>
+<div class="carte">
+<p>Le mail convient aux échanges courants. Le courrier recommandé reste le support des écrits qui engagent, ou dont il faut pouvoir prouver l'envoi et la réception.</p>
+<table><thead><tr><th>Situation</th><th>Support</th><th>Formules</th></tr></thead><tbody><tr><td>Réponse à une question, confirmation, relance</td><td><b>Mail</b></td><td>Bonjour Madame Durand, · Madame, … Cordialement, · Bien cordialement,</td></tr><tr><td>Résiliation, mise en demeure, contestation formelle</td><td><b>Lettre recommandée avec avis de réception</b> (papier ou électronique), sauf si le contrat prévoit un autre mode</td><td>Madame, … Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.</td></tr><tr><td>Courrier officiel à un client ou à un partenaire</td><td><b>Lettre</b></td><td>Madame, … Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.</td></tr></tbody></table>
+<div class="enc ci"><span class="t">LA MISE EN PAGE D'UNE LETTRE</span>En haut à gauche, l'expéditeur ; en dessous à droite, le destinataire ; puis le lieu et la date, à droite. Viennent ensuite les références et l'objet, la formule d'appel, le corps, la formule finale et la signature. La mention des pièces jointes (P.J.) se place en bas, à gauche, sous la signature. On ne mélange pas les formules : « Je vous prie d'agréer… » ne se termine pas par « Cordialement ».</div>
+</div>
+<h2><span class="num">5 ·</span>Relire avant d'envoyer</h2>
+<div class="carte">
+<p>Un mail envoyé ne se rattrape pas. Une dernière relecture prend une minute et évite la plupart des incidents.</p>
+<table><thead><tr><th>Point</th><th>La vérification</th><th>Le piège</th></tr></thead><tbody><tr><td><b>Destinataires</b></td><td>À : ceux qui doivent agir · Cc : ceux qu'on informe · Cci : un envoi groupé, pour ne pas dévoiler les adresses.</td><td>« Répondre à tous » quand tous ne sont pas concernés.</td></tr><tr><td><b>Objet</b></td><td>Il reflète le contenu actuel du mail.</td><td>Un objet hérité de trois échanges plus tôt.</td></tr><tr><td><b>Pièces jointes</b></td><td>Chaque pièce annoncée est bien jointe.</td><td>« Veuillez trouver ci-joint… » sans pièce jointe.</td></tr><tr><td><b>Faits</b></td><td>Les chiffres, les dates et les noms propres sont exacts.</td><td>Un montant ou une date recopiés de travers.</td></tr><tr><td><b>Historique</b></td><td>Avant de transférer, on supprime les échanges internes.</td><td>Un commentaire interne transféré au client.</td></tr><tr><td><b>Langue et ton</b></td><td>Les relectures des modules 1 à 4, puis une relecture du ton.</td><td>Un mail écrit sous le coup de l'agacement : laissez-le reposer.</td></tr></tbody></table>
+
+</div>
+<h2><span class="num">6 ·</span>À retenir</h2>
+<div class="carte"><ol class="q"><li>Un objet précis et court : le sujet et un élément qui l'identifie.</li><li>Le contexte en une phrase, l'information principale tout de suite, puis la suite à donner : qui fait quoi, et quand.</li><li>Un ton factuel et courtois : ni reproche, ni excès d'excuses, ni promesse qu'on ne maîtrise pas.</li><li>Mail pour l'échange courant, lettre recommandée pour ce qui engage ; et toujours une relecture avant l'envoi : destinataires, objet, pièces jointes, faits.</li></ol></div>
+<h2><span class="num">7 ·</span>Sources</h2><div class="carte"><ul><li>Office québécois de la langue française, <i>Vitrine linguistique</i> : « Généralités sur la rédaction du courriel », « Objet du courriel », « Éléments de l'en-tête dans le courriel », « Synthèse des éléments de la lettre administrative » (vitrinelinguistique.oqlf.gouv.qc.ca).</li></ul><p style="font-size:13.5px">Sources consultées le 27 décembre 2026.</p></div><footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
